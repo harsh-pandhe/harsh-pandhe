@@ -44,7 +44,7 @@ publications:
   - IRJMETS (2024) — "Collaborative Real-Time Code" (distributed systems)
 leadership:  Web, Cybersecurity & Blockchain Head, IIC-SIT · Lead Organizer, Project Morpheus 2026
 core_stack:  [ROS 2, ArduPilot, PX4, Gazebo, Python, PyTorch, Rust, TypeScript, Next.js, PostgreSQL, Solidity, Docker]
-open_source: 122 public showcase & open-source repositories · open PRs to validator.js and Textualize/rich
+open_source: 123 public showcase & open-source repositories · open PRs to validator.js and Textualize/rich
 contact:     harshpandhehome@gmail.com · https://harshpandhe.com · https://github.com/harsh-pandhe
 open_to:     Research collaborations · Open-source work · Robotics & quant roles · Entrepreneurship & innovation (graduate study)
 ```
@@ -57,7 +57,7 @@ open_to:     Research collaborations · Open-source work · Robotics & quant rol
 ## 🟢 What I'm working on right now
 
 - 🎆 **[Taramandal](https://github.com/harsh-pandhe/Taramandal-GCS) — the drone light-show startup.** A three-person team has merged **214 pull requests**: the simulator flies **1,000 drones in real time**, shows run end to end on PX4 SITL, and **1,994 automated tests** guard every change. An F450 / Pixhawk test drone is the hardware mule, and **Sovereign-X**, our own sub-250 g show drone, is designed (five custom boards, all passing design-rule checks); the RTK hardware alpha is next. Pre-incorporation, pre-revenue.
-- 🇸🇬 **Singapore–India Hackathon 2026 (SMU, 15–17 Nov)** — one of 60 Indian delegates, FinTech/InsurTech track for Income Insurance with Team FIN-2. We built **DayCover+**, weather-triggered income cover for hawkers (11 years of NEA data replayed across 123 hawker centres), and learned from the back-test that in the 2015 and 2019 haze every stall pays on the same days. We did not reach the finals; the people and the questions were the real prize.
+- 🇸🇬 **[Singapore–India Hackathon 2026 (SMU, 15–17 Nov)](https://github.com/harsh-pandhe/sih2026-fin2)** — one of 60 Indian delegates, FinTech/InsurTech track for Income Insurance with Team FIN-2. We built **DayCover+**, weather-triggered income cover for hawkers (11 years of NEA data replayed across 123 hawker centres), and learned from the back-test that in the 2015 and 2019 haze every stall pays on the same days. We did not reach the finals; the people and the questions were the real prize.
 - 🛰️ **[IRoC-U 2026](https://github.com/harsh-pandhe/iroc-ascend-nav)** — one of 20 teams in the ISRO Final Field Round (Bengaluru), navigation lead for a GPS-denied drone: **30/30 autonomy runs** in simulation, a real lift-off, and a vibration-to-estimator failure traced and fixed from 120 flight logs.
 - 🤖 **MARS v1.0.0** stands as a research artifact, archived on **Zenodo (DOI [10.5281/zenodo.22758286](https://doi.org/10.5281/zenodo.22758286))**, with its negative result published alongside it.
 - 🎧 **[T.U.L.I.P. Wearables](https://github.com/harsh-pandhe/tulip-wearables)** — building a local-first ESP32-S3 Sense camera pendant and charging dock routing via phone Whisper Nano + Tailscale to a home RTX 4060 workstation (Ollama, Neo4j, FastMCP); shipped the phone-to-workstation bridge contract, tested frame codec, firmware scaffold, and 17 product renders.
@@ -309,6 +309,7 @@ Overseeing web, security and blockchain across campus initiatives for 500+ stude
 | 🌱 **[Project-Chloris](https://github.com/harsh-pandhe/Project-Chloris)** | Autonomous precision reforestation UAV system — 10–15 kg bio-composite micro-dart seeding on steep terrain | ROS 2 · PX4 · ArduPilot · LiDAR | Public showcase · Private core |
 | 🛡️ **[phishing-detection-extension](https://github.com/harsh-pandhe/phishing-detection-extension)** | Manifest V3 Chrome/Edge anti-phishing extension scoring URL, DNS, TLS/SSL, and DOM signals | TypeScript · Manifest V3 | Public showcase · Private core |
 | 🎵 **[Aura Music](https://github.com/harsh-pandhe/Music)** | Offline-first cross-device music player (Expo Android, desktop, web) backed by personal Linux PC daemon | Expo · Next.js · Firebase | Public showcase · Private core |
+| 🇸🇬 **[DayCover+ (sih2026-fin2)](https://github.com/harsh-pandhe/sih2026-fin2)** | Singapore–India Hackathon 2026 (SMU) FinTech/InsurTech pilot — parametric weather cover for hawkers (11 yrs NEA × 123 centres) | TypeScript · Next.js | Public showcase · Private core |
 
 </details>
 
