@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://harshpandhe.com"><img src="https://img.shields.io/badge/Portfolio-harshpandhe.com-0891b2?style=for-the-badge" alt="Portfolio: harshpandhe.com" /></a>
+  <a href="https://harshpandhe.com/Harsh_Pandhe_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-111827?style=for-the-badge" alt="Resume (PDF)" /></a>
   <a href="https://www.linkedin.com/in/harshpandhe/"><img src="https://img.shields.io/badge/LinkedIn-Harsh_Pandhe-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile of Harsh Pandhe" /></a>
   <a href="https://papers.ssrn.com/abstract=7137361"><img src="https://img.shields.io/badge/SSRN-Published_Paper-1a4c8b?style=for-the-badge" alt="SSRN published paper by Harsh Pandhe" /></a>
   <a href="https://dev.to/harshpandhe"><img src="https://img.shields.io/badge/Dev.to-harshpandhe-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="Dev.to blog" /></a>
@@ -165,7 +166,7 @@ Infrastructure intelligence from **Sentinel-2**: automated measurement of constr
 ### [RopeIQ / Autonomous-Ropeway-Alignment](https://github.com/harsh-pandhe/Autonomous-Ropeway-Alignment) — Eurocode-validated optimizer <sub>`public showcase · private core`</sub>
 DEM + two station coordinates → permit-grade aerial ropeway alignment (towers, catenary, safety envelope, DXF, LandXML, Google Earth KML, 3-D twin, BOM, capex) in under 15 seconds on a laptop.
 
-- **Checked against 18 real installations** on six continents (18/18 within ±15 % span) — Aiguille du Midi 0.6 %, Zugspitze 2.7 %, Whistler Peak2Peak 7.2 %
+- **Checked against 19 real installations** on six continents — Aiguille du Midi 0.6 %, Zugspitze 2.7 %, Whistler Peak2Peak 7.2 %
 - Catenary mechanics validated to 0.00 % against three textbook references (sag / length / tension)
 - Eurocode envelope: EN 12929-1 clearance · EN 1991-1-4 wind · ISO 12494 ice · EN 1993-1-1 tower buckling · ANSI B77.1 live load
 - Four optimizers benchmarked head-to-head: DEAP GA · pymoo NSGA-II · stable-baselines3 PPO · scikit-learn RSM surrogate
@@ -265,7 +266,7 @@ Overseeing web, security and blockchain across campus initiatives for 500+ stude
 | Project | What it is | Stack | Status |
 |---|---|---|---|
 | 🛰️ **[Taramandal-GCS](https://github.com/harsh-pandhe/Taramandal-GCS)** | Drone-swarm monorepo — `tara-core` unified safety limits, `tara-sim` vectorized simulator, `tara` CLI, 1,000-drone night-sky viewport with deviation HUD, broadcast/TDMA link layer, point-cloud voxelizer, downwash-cone optimizer, scene sequencer, CesiumJS Earth view, `.skyc` import; Ed25519-signed trajectories, HMAC-authenticated broadcast, dynamic geofence, 1,000 sim drones in real time; operator RBAC, fleet-lifecycle FSM, pre-arm interlocks, per-drone abort; single-drone V1 mode, fail-closed export gate, fidelity-tier labelling | Python · PX4 · FastAPI · React · Three.js | Public showcase · Private core |
-| 💰 **[Autonomous-Ropeway-Alignment (RopeIQ)](https://github.com/harsh-pandhe/Autonomous-Ropeway-Alignment)** | Eurocode-validated ropeway alignment optimizer — 18/18 real installations within ±15 % span, four optimizers, DXF/LandXML/KML export, permit dossier with CAPEX + span summary, Postgres PITR with verified restore | Python · FastAPI · PostgreSQL · PyVista | Public showcase · Private core |
+| 💰 **[Autonomous-Ropeway-Alignment (RopeIQ)](https://github.com/harsh-pandhe/Autonomous-Ropeway-Alignment)** | Eurocode-validated ropeway alignment optimizer — validated on 19 real installations across six continents, four optimizers, DXF/LandXML/KML export, permit dossier with CAPEX + span summary, Postgres PITR with verified restore | Python · FastAPI · PostgreSQL · PyVista | Public showcase · Private core |
 | 💼 **[DoppelDash](https://github.com/harsh-pandhe/DoppelDash)** | Multi-tenant enterprise operational platform — full `orgId` route scoping, organization self-signup, Bearer-token auth with refresh rotation, Flutter Android client with TOTP 2FA & Play entitlements (442 tests), web CI at 1,071 tests | TypeScript · React · Node.js · MongoDB · Flutter | Public showcase · Private core |
 | 📊 **[AlgoTrade](https://github.com/harsh-pandhe/AlgoTrade)** | Systematic NSE momentum system — HMM regime, XGBoost research, Ollama LLM layer, Telegram ops, SEBI 2026 compliance; isolated live pilot with fail-closed kill switch, F&O falsification track; source of the SSRN papers | Python · Upstox V3 · XGBoost · Flask | Public showcase · Private core |
 | 🛰️ **[terra-verify](https://github.com/harsh-pandhe/terra-verify)** | Construction progress measured from Sentinel-2 imagery; train/test separation enforced in CI. Formal backtest scorecard over six real sites incl. sourced negative cases, AOI-draw UI with SSE job status | Python · Sentinel-2 · FastAPI · Next.js | Public showcase · Private core |
