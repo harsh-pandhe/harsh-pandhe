@@ -2,7 +2,7 @@
 
 **Harsh Pandhe** is a robotics and systems engineer based in Navi Mumbai, India. He builds autonomous navigation stacks (ROS 2, ArduPilot/PX4, LiDAR SLAM), multi-agent reinforcement learning for robot swarms, quantitative trading research, and geospatial infrastructure software. He is the founder of **Taramandal** (drone light-show software), a former **Software Development Intern at Doppelmayr**, an **ISRO Robotics Challenge (IRoC-U 2026) Finalist** (one of 20 teams in the Final Field Round) as Autonomous Navigation Lead Engineer, the **Smart India Hackathon 2025 National Winner**, and an **SSRN-published quantitative finance researcher**.
 
-> Teensy firmware, a Rust order-matching engine, Sentinel-2 pipelines, ROS 2 swarms, Solidity contracts. 160+ repositories in, the range is less scattered than it looks — I keep landing in the same place: **systems that touch the physical world, where being wrong is expensive and nobody grades you on the demo.**
+> Teensy firmware, a Rust order-matching engine, Sentinel-2 pipelines, ROS 2 swarms, Solidity contracts. 180+ repositories in, the range is less scattered than it looks — I keep landing in the same place: **systems that touch the physical world, where being wrong is expensive and nobody grades you on the demo.**
 
 <p align="center">
   <a href="https://harshpandhe.com"><img src="https://img.shields.io/badge/Portfolio-harshpandhe.com-0891b2?style=for-the-badge" alt="Portfolio: harshpandhe.com" /></a>
@@ -44,7 +44,7 @@ publications:
   - IRJMETS (2024) — "Collaborative Real-Time Code" (distributed systems)
 leadership:  Web, Cybersecurity & Blockchain Head, IIC-SIT · Lead Organizer, Project Morpheus 2026
 core_stack:  [ROS 2, ArduPilot, PX4, Gazebo, Python, PyTorch, Rust, TypeScript, Next.js, PostgreSQL, Solidity, Docker]
-open_source: 112 public showcase & open-source repositories · open PRs to validator.js and Textualize/rich
+open_source: 122 public showcase & open-source repositories · open PRs to validator.js and Textualize/rich
 contact:     harshpandhehome@gmail.com · https://harshpandhe.com · https://github.com/harsh-pandhe
 open_to:     Research collaborations · Open-source work · Robotics & quant roles · Entrepreneurship & innovation (graduate study)
 ```
@@ -58,9 +58,9 @@ open_to:     Research collaborations · Open-source work · Robotics & quant rol
 
 - 🎆 **[Taramandal](https://github.com/harsh-pandhe/Taramandal-GCS) — the drone light-show startup.** A three-person team has merged **214 pull requests**: the simulator flies **1,000 drones in real time**, shows run end to end on PX4 SITL, and **1,994 automated tests** guard every change. An F450 / Pixhawk test drone is the hardware mule, and **Sovereign-X**, our own sub-250 g show drone, is designed (five custom boards, all passing design-rule checks); the RTK hardware alpha is next. Pre-incorporation, pre-revenue.
 - 🇸🇬 **Singapore–India Hackathon 2026 (SMU, 15–17 Nov)** — one of 60 Indian delegates, FinTech/InsurTech track for Income Insurance with Team FIN-2. We built **DayCover+**, weather-triggered income cover for hawkers (11 years of NEA data replayed across 123 hawker centres), and learned from the back-test that in the 2015 and 2019 haze every stall pays on the same days. We did not reach the finals; the people and the questions were the real prize.
-- 🛰️ **IRoC-U 2026** — one of 20 teams in the ISRO Final Field Round (Bengaluru), navigation lead for a GPS-denied drone: **30/30 autonomy runs** in simulation, a real lift-off, and a vibration-to-estimator failure traced and fixed from 120 flight logs.
+- 🛰️ **[IRoC-U 2026](https://github.com/harsh-pandhe/iroc-ascend-nav)** — one of 20 teams in the ISRO Final Field Round (Bengaluru), navigation lead for a GPS-denied drone: **30/30 autonomy runs** in simulation, a real lift-off, and a vibration-to-estimator failure traced and fixed from 120 flight logs.
 - 🤖 **MARS v1.0.0** stands as a research artifact, archived on **Zenodo (DOI [10.5281/zenodo.22758286](https://doi.org/10.5281/zenodo.22758286))**, with its negative result published alongside it.
-- 🎧 **T.U.L.I.P. Wearables** — building a local-first ESP32-S3 Sense camera pendant and charging dock routing via phone Whisper Nano + Tailscale to a home RTX 4060 workstation (Ollama, Neo4j, FastMCP); shipped the phone-to-workstation bridge contract, tested frame codec, firmware scaffold, and 17 product renders.
+- 🎧 **[T.U.L.I.P. Wearables](https://github.com/harsh-pandhe/tulip-wearables)** — building a local-first ESP32-S3 Sense camera pendant and charging dock routing via phone Whisper Nano + Tailscale to a home RTX 4060 workstation (Ollama, Neo4j, FastMCP); shipped the phone-to-workstation bridge contract, tested frame codec, firmware scaffold, and 17 product renders.
 - 📱 **[Potnis (ExpenseTracker)](https://github.com/harsh-pandhe/ExpenseTracker) v1.4.1** — live on Google Play; shipped the v1.4.0–1.4.1 sovereign ledger overhaul, insights health pulse, privacy charter, and hardened on-device UPI/card alert parsing.
 - 🎓 **Next:** applying to SMU's MSc in Entrepreneurship and Innovation, to turn technical prototypes into ventures.
 
@@ -289,21 +289,26 @@ Overseeing web, security and blockchain across campus initiatives for 500+ stude
 | 📅 **[365DaysOfCodeChallenge2k25](https://github.com/harsh-pandhe/365DaysOfCodeChallenge2k25)** | A year-long daily coding challenge, in public — CodeQL-clean, dependency CVEs patched via overrides | Python · Web | Public · Day 139 |
 | 📡 **[Lidar](https://github.com/harsh-pandhe/Lidar)** · **[thermal](https://github.com/harsh-pandhe/thermal)** · **[UWB](https://github.com/harsh-pandhe/UWB)** | Sensor-integration research modules for the ASCEND / IRoC drone stack | Python | Public · Research |
 | 📷 **[esp32cam-01…06](https://github.com/harsh-pandhe?tab=repositories&q=esp32cam)** | Six teaching-grade ESP32-CAM builds — live stream, SD-card timestamping, photo booth, timelapse, PIR security, Telegram alerts | C++ · ESP32-CAM | Public · Published |
-| 🛰️ **iroc-ascend-nav** <sub>`private core`</sub> | IRoC drone nav stack — simulation-first on a 1-year pure-sim roadmap; pure-Python 3-D occupancy mapping + 3-D A\* planning, Three.js dashboard, Mars heightmap terrain | Python · ROS 2 · NumPy · Three.js | Simulation-first |
+| 🛰️ **[iroc-ascend-nav](https://github.com/harsh-pandhe/iroc-ascend-nav)** | IRoC drone nav stack — simulation-first on a 1-year pure-sim roadmap; pure-Python 3-D occupancy mapping + 3-D A\* planning, Three.js dashboard, Mars heightmap terrain | Python · ROS 2 · NumPy · Three.js | Public showcase · Private core |
 | 🚉 **[pod-transit](https://github.com/harsh-pandhe/pod-transit)** | PRT/ATN digital-twin simulator — OD demand, RL dispatch, cost/ROI vs rail & BRT, SUMO/MATSim interop, 481 tests | React · TypeScript · Three.js · Expo | Public showcase · Private core |
 | 🛣️ **[linear-scheduler-app](https://github.com/harsh-pandhe/linear-scheduler-app)** | Line-of-Balance scheduler for highways, railways & pipelines — resource leveling, print composer, DXF backgrounds | Next.js · PostgreSQL · Prisma | Public showcase · Private core |
 | 🛠️ **[GripGroup](https://github.com/harsh-pandhe/GripGroup)** | Generative geospatial design for linear infrastructure — SRTM/PostGIS, multi-objective optimizer, LandXML export, Ray + Celery, credit-ledger billing | Python · React · PostGIS · Ray | Public showcase · Private core |
 | 🌾 **[KrishiPancham-AI](https://github.com/harsh-pandhe/KrishiPancham-AI)** | Agricultural AI companion — Panchang almanac + weather + NDVI crop health + 32 govt schemes; custom-trained crop-disease classifier at **97.4 % val accuracy** hybridised with Gemini; multilingual, voice I/O, offline-first | FastAPI · Expo · PyTorch · Postgres | Public showcase · Private core |
 | 📱 **[Potnis (ExpenseTracker)](https://github.com/harsh-pandhe/ExpenseTracker)** | Flutter Android app on Google Play — bank SMS / UPI alert parser for 10+ Indian banks, OTA updates, 4-layer dedup sync, biometric app lock, OCR evidence-gate benchmark harness | Flutter · TypeScript · MongoDB Atlas | Public showcase · v1.4.1 · Live on Play |
-| 🏙️ **city-companion** <sub>`private core`</sub> | Privacy-first mobility telemetry + AI survey generation for traffic analytics | TypeScript · Expo · Express · Prisma | Phase 4 |
-| 🛣️ **nextgen-highspeed-toll** <sub>`private core`</sub> | Zero-hardware, fully simulated highway toll digital twin | React · MongoDB · RabbitMQ · ROS 2 | MVP |
+| 🏙️ **[city-companion](https://github.com/harsh-pandhe/city-companion)** | Privacy-first mobility telemetry + AI survey generation for traffic analytics | TypeScript · Expo · Express · Prisma | Public showcase · Private core |
+| 🛣️ **[nextgen-highspeed-toll](https://github.com/harsh-pandhe/nextgen-highspeed-toll)** | Zero-hardware, fully simulated highway toll digital twin | React · MongoDB · RabbitMQ · ROS 2 | Public showcase · Private core |
 | 💇 **[queuepay](https://github.com/harsh-pandhe/queuepay)** | QR-scan-to-pay salon queue booking — Next.js web + Flutter Android on Supabase, RLS-first data model, labelled good-first-issue backlog, Dependabot + CI from day one; first outside contribution (architecture flow diagram) merged | TypeScript · Flutter · Supabase | Public showcase · Private core |
 | 🧾 **[rentclear](https://github.com/harsh-pandhe/rentclear)** | Rent payment that stays TDS-compliant — s.194-IB / Form 26QC / Form 16C, UPI rail, PAN verification behind an Edge Function, citations re-grounded on the Income-tax Act 2025 | Flutter · Supabase · Razorpay | Public showcase · Private core |
 | 🚕 **[RideRadar](https://github.com/harsh-pandhe/RideRadar)** | Cab-fare aggregator across Uber/Ola/Rapido/Namma Yatri — real ONDC Beckn subscriber layer, TRV10 ride-hailing and TRV11 transit-to-QR-ticket flows, luggage/payload filter | Python · ONDC Beckn · Expo · Appium | Public showcase · Private core |
 | ⛽ **[fuel-margdarshak](https://github.com/harsh-pandhe/fuel-margdarshak)** | Fuel-station finder with Android Auto, route search, territory game and a B2B partner analytics dashboard — offline-first SQLite with observation-time conflict resolution, favourites/My Places, Devanagari keyword fallback | Flutter · Supabase · Android Auto | Public showcase · Private core |
 | 🧠 **Harsh OS** <sub>`private core`</sub> | Local-first 4-agent cognitive layer for LinkedIn — Tampermonkey ↔ Ollama, local vector DB, zero data leaves the machine | Vanilla JS · Ollama | v1 |
-| 🛰️ **cubesat-1u** <sub>`private core`</sub> | 1U CubeSat engineering programme — systems, flight software, electronics, mechanical and ground-segment tracks, first sprint on a telemetry vertical slice | Shell · Embedded | Sprint 1 |
-| 🎧 **T.U.L.I.P. Wearables** <sub>`private core`</sub> | Local-first ESP32-S3 camera pendant & dock routing via Whisper Nano + Tailscale to local RTX 4060 Ollama / Neo4j / FastMCP | ESP32-S3 · Whisper · Ollama · Neo4j | Bridge + CAD active |
+| 🛰️ **[cubesat-1u](https://github.com/harsh-pandhe/cubesat-1u)** | 1U CubeSat engineering programme — systems, flight software, electronics, mechanical and ground-segment tracks, first sprint on a telemetry vertical slice | Shell · Embedded | Public showcase · Private core |
+| 🎧 **[T.U.L.I.P. Wearables](https://github.com/harsh-pandhe/tulip-wearables)** | Local-first ESP32-S3 camera pendant & dock routing via Whisper Nano + Tailscale to local RTX 4060 Ollama / Neo4j / FastMCP | ESP32-S3 · Whisper · Ollama · Neo4j | Public showcase · Private core |
+| 💼 **[TenderLocal-AI](https://github.com/harsh-pandhe/TenderLocal-AI)** | Air-gapped NHAI & MoRTH tender/BOQ parser, compliance & penalty auditor, and local GPU RAG copilot | Python · Ollama · OCR · RAG | Public showcase · Private core |
+| 📊 **[agentic-cost-forecasting](https://github.com/harsh-pandhe/agentic-cost-forecasting)** | Construction cost forecasting (XGBoost/LightGBM + SHAP), versioned CPWD DSR 2023 Rate Vault v2, Evidence Graph, RAG4CM | Python · XGBoost · LightGBM · SHAP | Public showcase · Private core |
+| 🌱 **[Project-Chloris](https://github.com/harsh-pandhe/Project-Chloris)** | Autonomous precision reforestation UAV system — 10–15 kg bio-composite micro-dart seeding on steep terrain | ROS 2 · PX4 · ArduPilot · LiDAR | Public showcase · Private core |
+| 🛡️ **[phishing-detection-extension](https://github.com/harsh-pandhe/phishing-detection-extension)** | Manifest V3 Chrome/Edge anti-phishing extension scoring URL, DNS, TLS/SSL, and DOM signals | TypeScript · Manifest V3 | Public showcase · Private core |
+| 🎵 **[Aura Music](https://github.com/harsh-pandhe/Music)** | Offline-first cross-device music player (Expo Android, desktop, web) backed by personal Linux PC daemon | Expo · Next.js · Firebase | Public showcase · Private core |
 
 </details>
 
@@ -360,13 +365,9 @@ Coursework: Data Structures & Algorithms, Operating Systems, DBMS, Theory of Com
 </div>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=harsh-pandhe&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=10" alt="Harsh Pandhe's GitHub trophies" />
-</div>
-
-<div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harsh-pandhe/harsh-pandhe/output/github-snake-dark.svg" />
-    <img alt="Contribution graph rendered as a snake game" src="https://raw.githubusercontent.com/harsh-pandhe/harsh-pandhe/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harsh-pandhe/harsh-pandhe/output/pacman-contribution-graph-dark.svg" />
+    <img alt="Contribution graph rendered as a Pac-Man game" src="https://raw.githubusercontent.com/harsh-pandhe/harsh-pandhe/output/pacman-contribution-graph.svg" />
   </picture>
 </div>
 
