@@ -43,7 +43,7 @@ publications:
   - SSRN (2026) — "Diagnosing Low-Displacement Failure Mode in MAPPO for Multi-Robot Area Coverage"
   - Zenodo (2026) — MARS multi-robot area-coverage testbed, DOI 10.5281/zenodo.22758285
   - IRJMETS (2024) — "Collaborative Real-Time Code" (distributed systems)
-leadership:  Web, Cybersecurity & Blockchain Head, IIC-SIT · Lead Organizer, Project Morpheus 2026
+leadership:  Board Member, IIC-SIT (Web, Cybersecurity & Blockchain Head, Oct 2025 – Oct 2026) · Lead Organizer, Project Morpheus 2026
 core_stack:  [ROS 2, ArduPilot, PX4, Gazebo, Python, PyTorch, Rust, TypeScript, Next.js, PostgreSQL, Solidity, Docker]
 open_source: 123 public showcase & open-source repositories · open PRs to validator.js and Textualize/rich
 contact:     harshpandhehome@gmail.com · https://harshpandhe.com · https://github.com/harsh-pandhe
@@ -229,10 +229,10 @@ Leading GPS-denied autonomous UAV navigation: Fast-LIO SLAM over Livox MID-360, 
 
 Won nationally with **Team Algo Sapiens** among **10,000+ teams** with **Telhan Sathi** — the first team from SIT Lonavala ever to reach nationals, and to win. Architected the ML crop-shift models and IoT soil-detection hardware, interfaced the hardware to the app live when it failed during the 36-hour finale, and scripted the pitch sequence itself.
 
-### Web, Cybersecurity & Blockchain Head — IIC-SIT
-**Oct 2025 – present** · Institution's Innovation Council, SIT Lonavala
+### Board Member — IIC-SIT (earlier Web, Cybersecurity & Blockchain Head)
+**Head: Oct 2025 – Oct 2026 · Board Member: Nov 2026 – present** · Institution's Innovation Council, SIT Lonavala
 
-Overseeing web, security and blockchain across campus initiatives for 500+ students. **Lead Organizer of [Project Morpheus 2026](https://www.projectmorpheus.in/)** — a national 24-hour hackathon with 150+ teams, 1,300+ registrations across 5 domains and ₹2,00,000+ in prizes. Co-architected [Kalpataru 2025](https://www.thekalpataru.com/). Mentored **70+ developers** through the CODE2LAUNCH workshop; evaluated 50+ projects on architecture and security.
+Oversaw web, security and blockchain across campus initiatives for 500+ students. **Lead Organizer of [Project Morpheus 2026](https://www.projectmorpheus.in/)** — a national 24-hour hackathon with 150+ teams, 1,300+ registrations across 5 domains and ₹2,00,000+ in prizes. Co-architected [Kalpataru 2025](https://www.thekalpataru.com/). Mentored **70+ developers** through the CODE2LAUNCH workshop; evaluated 50+ projects on architecture and security.
 
 ---
 
