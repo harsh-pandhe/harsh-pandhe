@@ -311,6 +311,14 @@ Overseeing web, security and blockchain across campus initiatives for 500+ stude
 | 🛡️ **[phishing-detection-extension](https://github.com/harsh-pandhe/phishing-detection-extension)** | Manifest V3 Chrome/Edge anti-phishing extension scoring URL, DNS, TLS/SSL, and DOM signals | TypeScript · Manifest V3 | Public showcase · Private core |
 | 🎵 **[Aura Music](https://github.com/harsh-pandhe/Music)** | Offline-first cross-device music player (Expo Android, desktop, web) backed by personal Linux PC daemon | Expo · Next.js · Firebase | Public showcase · Private core |
 | 🇸🇬 **[DayCover+ (sih2026-fin2)](https://github.com/harsh-pandhe/sih2026-fin2)** | Singapore–India Hackathon 2026 (SMU) FinTech/InsurTech pilot — parametric weather cover for hawkers (11 yrs NEA × 123 centres) | TypeScript · Next.js | Public showcase · Private core |
+| 🚁 **[drone-project](https://github.com/harsh-pandhe/drone-project)** | Autonomous quadcopter control, MAVLink Pixhawk telemetry analysis and Livox LiDAR obstacle avoidance | Python · MAVLink · Pixhawk · LiDAR | Public showcase · Private core |
+| 🤖 **[IIC-Bot](https://github.com/harsh-pandhe/IIC-Bot)** | RAG assistant answering IIC SOPs, compliance rules and workflows | Next.js · LangChain · Pinecone · Groq | Public showcase · Private core |
+| 🏙️ **[City-Connect](https://github.com/harsh-pandhe/City-Connect)** | Smart-city platform: Django administration, AI issue verification, Solidity EcoCoin incentives | Django · Next.js · Solidity · MongoDB | Public showcase · Private core |
+| 🚚 **[logistics-dashboard](https://github.com/harsh-pandhe/logistics-dashboard)** | Operations command dashboard for shipment tracking, driver assignment and dispatch analytics | Next.js · TypeScript · Firebase | Public showcase · Private core |
+| 📝 **[codex-editor](https://github.com/harsh-pandhe/codex-editor)** | Multiplayer infinite whiteboard and collaborative workspace | Next.js · Clerk · Convex · Liveblocks | Public showcase · Private core |
+| 🛒 **[e-commerce-store](https://github.com/harsh-pandhe/e-commerce-store)** | MERN retail platform with Shopping and Admin portals, Cloudinary media, PayPal checkout | MongoDB · Express · React · Node.js | Public showcase · Private core |
+| 🏨 **[PM](https://github.com/harsh-pandhe/PM)** | Accommodation, QR check-in, room inventory and financial audit platform for large hackathons | React · Express · MongoDB · Three.js | Public showcase · Private core |
+| 🔬 **[Decentralized-Science](https://github.com/harsh-pandhe/Decentralized-Science)** | Web3 scientific publishing with IPFS content addressing and AI-assisted peer-review provenance | TypeScript · IPFS · Ethereum | Public showcase · Private core |
 
 </details>
 
