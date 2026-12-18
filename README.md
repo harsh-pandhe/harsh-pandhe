@@ -6,6 +6,9 @@
 
 <p align="center">
   <a href="https://harshpandhe.com"><img src="https://img.shields.io/badge/Portfolio-harshpandhe.com-0891b2?style=for-the-badge" alt="Portfolio: harshpandhe.com" /></a>
+  <a href="https://harshpandhe.com/taramandal"><img src="https://img.shields.io/badge/Taramandal-Drone_Shows-FFB74D?style=for-the-badge" alt="Taramandal: harshpandhe.com/taramandal" /></a>
+  <a href="https://harshpandhe.com/blogs"><img src="https://img.shields.io/badge/Blogs_%26_Papers-Read-22D36B?style=for-the-badge" alt="Blogs & Papers: harshpandhe.com/blogs" /></a>
+  <a href="https://harshpandhe.com/links"><img src="https://img.shields.io/badge/Links_%26_Gallery-Hub-6366F1?style=for-the-badge" alt="Links & Gallery: harshpandhe.com/links" /></a>
   <a href="https://harshpandhe.com/Harsh_Pandhe_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-111827?style=for-the-badge" alt="Resume (PDF)" /></a>
   <a href="https://www.linkedin.com/in/harshpandhe/"><img src="https://img.shields.io/badge/LinkedIn-Harsh_Pandhe-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile of Harsh Pandhe" /></a>
   <a href="https://papers.ssrn.com/abstract=7137361"><img src="https://img.shields.io/badge/SSRN-Published_Paper-1a4c8b?style=for-the-badge" alt="SSRN published paper by Harsh Pandhe" /></a>
