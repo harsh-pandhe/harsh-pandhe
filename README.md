@@ -48,7 +48,7 @@ publications:
   - IRJMETS (2024) — "Collaborative Real-Time Code" (distributed systems)
 leadership:  Board Member, IIC-SIT (Web, Cybersecurity & Blockchain Head, Oct 2025 – Oct 2026) · Lead Organizer, Project Morpheus 2026
 core_stack:  [ROS 2, ArduPilot, PX4, Gazebo, Python, PyTorch, Rust, TypeScript, Next.js, PostgreSQL, Solidity, Docker]
-open_source: 123 public showcase & open-source repositories · open PRs to validator.js and Textualize/rich
+open_source: 123 public showcase & open-source repositories · open PRs to validator.js, Textualize/rich, ophyd-async and ArduPilot MethodicConfigurator
 contact:     harshpandhehome@gmail.com · https://harshpandhe.com · https://github.com/harsh-pandhe
 open_to:     Research collaborations · Open-source work · Robotics & quant roles · Entrepreneurship & innovation (graduate study)
 ```
@@ -61,14 +61,15 @@ open_to:     Research collaborations · Open-source work · Robotics & quant rol
 ## 🟢 What I'm working on right now
 
 - 🎆 **[Taramandal](https://github.com/taramandal-hq/Taramandal-GCS) — the drone light-show startup.** A three-person team has merged **214 pull requests**: the simulator flies **1,000 drones in real time**, shows run end to end on PX4 SITL, and **1,994 automated tests** guard every change. An F450 / Pixhawk test drone is the hardware mule, and **Sovereign-X**, our own sub-250 g show drone, is designed (five custom boards, all passing design-rule checks); the RTK hardware alpha is next. Pre-incorporation, pre-revenue.
+- 💻 **[Aksh](https://akshlang.dev)** — my custom programming language project; the official site lives in the public repo [`akshlang/website`](https://github.com/akshlang/website) while the compiler stays private.
+- 🖥️ **[SthiraOS](https://harsh-pandhe.github.io/sthiraos)** — my made-in-India operating system project (renamed and live).
 - 🇸🇬 **[Singapore–India Hackathon 2026 (SMU, 15–17 Nov)](https://github.com/harsh-pandhe/sih2026-fin2)** — one of 60 Indian delegates, FinTech/InsurTech track for Income Insurance with Team FIN-2. We built **DayCover+**, weather-triggered income cover for hawkers (11 years of NEA data replayed across 123 hawker centres), and learned from the back-test that in the 2015 and 2019 haze every stall pays on the same days. We did not reach the finals; the people and the questions were the real prize.
 - 🛰️ **[IRoC-U 2026](https://github.com/harsh-pandhe/iroc-ascend-nav)** — one of 20 teams in the ISRO Final Field Round (Bengaluru), navigation lead for a GPS-denied drone: **30/30 autonomy runs** in simulation, a real lift-off, and a vibration-to-estimator failure traced and fixed from 120 flight logs.
 - 🤖 **MARS v1.0.0** stands as a research artifact, archived on **Zenodo (DOI [10.5281/zenodo.22758286](https://doi.org/10.5281/zenodo.22758286))**, with its negative result published alongside it.
 - 🎧 **[T.U.L.I.P. Wearables](https://github.com/harsh-pandhe/tulip-wearables)** — building a local-first ESP32-S3 Sense camera pendant and charging dock routing via phone Whisper Nano + Tailscale to a home RTX 4060 workstation (Ollama, Neo4j, FastMCP); shipped the phone-to-workstation bridge contract, tested frame codec, firmware scaffold, and 17 product renders.
-- 📱 **[Potnis (ExpenseTracker)](https://github.com/harsh-pandhe/ExpenseTracker) v1.4.1** — live on Google Play; shipped the v1.4.0–1.4.1 sovereign ledger overhaul, insights health pulse, privacy charter, and hardened on-device UPI/card alert parsing.
 - 🎓 **Next:** applying to SMU's MSc in Entrepreneurship and Innovation, to turn technical prototypes into ventures.
 
-<sub>↻ Updated 2026-12-09</sub>
+<sub>↻ Updated 2027-01-01</sub>
 
 ---
 
@@ -298,7 +299,7 @@ Oversaw web, security and blockchain across campus initiatives for 500+ students
 | 🛣️ **[linear-scheduler-app](https://github.com/harsh-pandhe/linear-scheduler-app)** | Line-of-Balance scheduler for highways, railways & pipelines — resource leveling, print composer, DXF backgrounds | Next.js · PostgreSQL · Prisma | Public showcase · Private core |
 | 🛠️ **[GripGroup](https://github.com/harsh-pandhe/GripGroup)** | Generative geospatial design for linear infrastructure — SRTM/PostGIS, multi-objective optimizer, LandXML export, Ray + Celery, credit-ledger billing | Python · React · PostGIS · Ray | Public showcase · Private core |
 | 🌾 **[KrishiPancham-AI](https://github.com/harsh-pandhe/KrishiPancham-AI)** | Agricultural AI companion — Panchang almanac + weather + NDVI crop health + 32 govt schemes; custom-trained crop-disease classifier at **97.4 % val accuracy** hybridised with Gemini; multilingual, voice I/O, offline-first | FastAPI · Expo · PyTorch · Postgres | Public showcase · Private core |
-| 📱 **[Potnis (ExpenseTracker)](https://github.com/harsh-pandhe/ExpenseTracker)** | Flutter Android app on Google Play — bank SMS / UPI alert parser for 10+ Indian banks, OTA updates, 4-layer dedup sync, biometric app lock, OCR evidence-gate benchmark harness | Flutter · TypeScript · MongoDB Atlas | Public showcase · v1.4.1 · Live on Play |
+| 📱 **[Potnis (ExpenseTracker)](https://github.com/harsh-pandhe/ExpenseTracker)** | Flutter Android app on Google Play — bank SMS / UPI alert parser for 10+ Indian banks, OTA updates, 4-layer dedup sync, biometric app lock, OCR evidence-gate benchmark harness | Flutter · TypeScript · MongoDB Atlas | Public showcase · v1.6.0 live on Play · v1.7.0 in review |
 | 🏙️ **[city-companion](https://github.com/harsh-pandhe/city-companion)** | Privacy-first mobility telemetry + AI survey generation for traffic analytics | TypeScript · Expo · Express · Prisma | Public showcase · Private core |
 | 🛣️ **[nextgen-highspeed-toll](https://github.com/harsh-pandhe/nextgen-highspeed-toll)** | Zero-hardware, fully simulated highway toll digital twin | React · MongoDB · RabbitMQ · ROS 2 | Public showcase · Private core |
 | 💇 **[queuepay](https://github.com/harsh-pandhe/queuepay)** | QR-scan-to-pay salon queue booking — Next.js web + Flutter Android on Supabase, RLS-first data model, labelled good-first-issue backlog, Dependabot + CI from day one; first outside contribution (architecture flow diagram) merged | TypeScript · Flutter · Supabase | Public showcase · Private core |
@@ -331,6 +332,8 @@ Oversaw web, security and blockchain across campus initiatives for 500+ students
 |---|---|
 | **[validatorjs/validator.js](https://github.com/validatorjs/validator.js)** | [#2713](https://github.com/validatorjs/validator.js/pull/2713) — fixes the `uz-UZ` mobile-phone regex (adds missing carrier prefixes); **open**, awaiting review |
 | **[Textualize/rich](https://github.com/Textualize/rich)** | [#4129](https://github.com/Textualize/rich/pull/4129) — docs: removes a dead link from the README (fixes [#4123](https://github.com/Textualize/rich/issues/4123)); **open** |
+| **[bluesky/ophyd-async](https://github.com/bluesky/ophyd-async)** | [#1593](https://github.com/bluesky/ophyd-async/pull/1593) — avoids adding a self-named child when mocking `DeviceVector`; **open** |
+| **[ArduPilot/MethodicConfigurator](https://github.com/ArduPilot/MethodicConfigurator)** | [#2651](https://github.com/ArduPilot/MethodicConfigurator/pull/2651) — accepts heli ArduCopter logs in Heli projects; **open** |
 
 ---
 
@@ -408,12 +411,14 @@ Coursework: Data Structures & Algorithms, Operating Systems, DBMS, Theory of Com
 - [ ] **AlgoTrade live pilot** — run the real-money track to a full reporting window and publish the paper-vs-live slippage honestly
 - [ ] **Taramandal Studio** — Web Audio music visualizer and multi-track LED choreography editor (the last open `difficulty:core` issue)
 - [ ] **queuepay** — close out the Phase 1 MVP backlog with outside contributors
+- [ ] **Potnis v1.7.0** — clear Google Play review and roll out
+- [ ] **Upstream PRs** — get the ophyd-async and MethodicConfigurator fixes merged
 - [ ] **MARS** — submit the swarm-coverage paper (and its negative-result companion) as an arXiv preprint
 - [ ] **SIH 2026** — take the FleetOps command-center prototype from mock to working pilot
 - [ ] **AlgoTrade F&O** — take OPT-FLOW-001 from HOLD to a decisive promote-or-kill under the new cost and margin models
 - [ ] **Taramandal Studio AI** — local Ollama show copilot, image-to-formation and music-aware choreography (epic open)
 - [ ] **Taramandal V1 end-to-end** — a Studio-built show flown in PX4 SITL + Gazebo, plus the arm / ~1 m hover / slow-land single-drone acceptance run
-- [ ] **Taramandal validation at scale** — bring `/api/validate` at 500–1,000 drones down from minutes to interactive
+- [x] ✅ **Taramandal validation at scale** — `/api/validate` optimized from minutes to sub-second latency
 - [ ] **DoppelDash web launch** — execute the production cutover plan after staging sign-off
 - [x] ✅ **Taramandal public showcase** — public docs & release showcase opened, with operator RBAC, fleet-lifecycle FSM, pre-arm interlocks and per-drone abort; core maintained privately
 - [x] ✅ **kisan-micro-erp MVP** — offline-first double-entry ERP finished and QA'd on a physical Android device
