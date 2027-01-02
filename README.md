@@ -7,6 +7,9 @@
 <p align="center">
   <a href="https://harshpandhe.com"><img src="https://img.shields.io/badge/Portfolio-harshpandhe.com-0891b2?style=for-the-badge" alt="Portfolio: harshpandhe.com" /></a>
   <a href="https://harshpandhe.com/taramandal"><img src="https://img.shields.io/badge/Taramandal-Drone_Shows-FFB74D?style=for-the-badge" alt="Taramandal: harshpandhe.com/taramandal" /></a>
+  <a href="https://akshlang.dev"><img src="https://img.shields.io/badge/Aksh-Language-38BDF8?style=for-the-badge" alt="Aksh: akshlang.dev" /></a>
+  <a href="https://harsh-pandhe.github.io/sthiraos"><img src="https://img.shields.io/badge/SthiraOS-Made_in_India-FB923C?style=for-the-badge" alt="SthiraOS" /></a>
+  <a href="https://play.google.com/store/apps/details?id=app.baaki"><img src="https://img.shields.io/badge/Potnis-Google_Play-22C55E?style=for-the-badge" alt="Potnis on Google Play" /></a>
   <a href="https://harshpandhe.com/blogs"><img src="https://img.shields.io/badge/Blogs_%26_Papers-Read-22D36B?style=for-the-badge" alt="Blogs & Papers: harshpandhe.com/blogs" /></a>
   <a href="https://harshpandhe.com/links"><img src="https://img.shields.io/badge/Links_%26_Gallery-Hub-6366F1?style=for-the-badge" alt="Links & Gallery: harshpandhe.com/links" /></a>
   <a href="https://harshpandhe.com/Harsh_Pandhe_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-111827?style=for-the-badge" alt="Resume (PDF)" /></a>
@@ -67,9 +70,10 @@ open_to:     Research collaborations · Open-source work · Robotics & quant rol
 - 🛰️ **[IRoC-U 2026](https://github.com/harsh-pandhe/iroc-ascend-nav)** — one of 20 teams in the ISRO Final Field Round (Bengaluru), navigation lead for a GPS-denied drone: **30/30 autonomy runs** in simulation, a real lift-off, and a vibration-to-estimator failure traced and fixed from 120 flight logs.
 - 🤖 **MARS v1.0.0** stands as a research artifact, archived on **Zenodo (DOI [10.5281/zenodo.22758286](https://doi.org/10.5281/zenodo.22758286))**, with its negative result published alongside it.
 - 🎧 **[T.U.L.I.P. Wearables](https://github.com/harsh-pandhe/tulip-wearables)** — building a local-first ESP32-S3 Sense camera pendant and charging dock routing via phone Whisper Nano + Tailscale to a home RTX 4060 workstation (Ollama, Neo4j, FastMCP); shipped the phone-to-workstation bridge contract, tested frame codec, firmware scaffold, and 17 product renders.
+- 📱 **[Potnis (ExpenseTracker)](https://play.google.com/store/apps/details?id=app.baaki)** — 100% offline Android UPI & bank expense tracker live on Google Play and **[AlternativeTo](https://alternativeto.net/software/potnis/about/)** (zero cloud, zero bank login, zero `INTERNET` permission).
 - 🎓 **Next:** applying to SMU's MSc in Entrepreneurship and Innovation, to turn technical prototypes into ventures.
 
-<sub>↻ Updated 2027-01-01</sub>
+<sub>↻ Updated 2027-01-02</sub>
 
 ---
 
@@ -299,7 +303,9 @@ Oversaw web, security and blockchain across campus initiatives for 500+ students
 | 🛣️ **[linear-scheduler-app](https://github.com/harsh-pandhe/linear-scheduler-app)** | Line-of-Balance scheduler for highways, railways & pipelines — resource leveling, print composer, DXF backgrounds | Next.js · PostgreSQL · Prisma | Public showcase · Private core |
 | 🛠️ **[GripGroup](https://github.com/harsh-pandhe/GripGroup)** | Generative geospatial design for linear infrastructure — SRTM/PostGIS, multi-objective optimizer, LandXML export, Ray + Celery, credit-ledger billing | Python · React · PostGIS · Ray | Public showcase · Private core |
 | 🌾 **[KrishiPancham-AI](https://github.com/harsh-pandhe/KrishiPancham-AI)** | Agricultural AI companion — Panchang almanac + weather + NDVI crop health + 32 govt schemes; custom-trained crop-disease classifier at **97.4 % val accuracy** hybridised with Gemini; multilingual, voice I/O, offline-first | FastAPI · Expo · PyTorch · Postgres | Public showcase · Private core |
-| 📱 **[Potnis (ExpenseTracker)](https://github.com/harsh-pandhe/ExpenseTracker)** | Flutter Android app on Google Play — bank SMS / UPI alert parser for 10+ Indian banks, OTA updates, 4-layer dedup sync, biometric app lock, OCR evidence-gate benchmark harness | Flutter · TypeScript · MongoDB Atlas | Public showcase · v1.6.0 live on Play · v1.7.0 in review |
+| 💻 **[Aksh](https://akshlang.dev)** | Custom programming language project with official site at `akshlang.dev` (public site repo: [`akshlang/website`](https://github.com/akshlang/website)) | Compilers · Web | Public site · Private compiler |
+| 🖥️ **[SthiraOS](https://harsh-pandhe.github.io/sthiraos)** | Made-in-India operating system project — one steady system for every PC in the lab | OS · Systems | Live site · Active |
+| 📱 **[Potnis (ExpenseTracker)](https://github.com/harsh-pandhe/ExpenseTracker)** | Flutter Android app on Google Play & [AlternativeTo](https://alternativeto.net/software/potnis/about/) — bank SMS / UPI alert parser for 10+ Indian banks, zero cloud, zero bank login, biometric lock | Flutter · Drift/SQLite · TypeScript | Live on Play & AlternativeTo |
 | 🏙️ **[city-companion](https://github.com/harsh-pandhe/city-companion)** | Privacy-first mobility telemetry + AI survey generation for traffic analytics | TypeScript · Expo · Express · Prisma | Public showcase · Private core |
 | 🛣️ **[nextgen-highspeed-toll](https://github.com/harsh-pandhe/nextgen-highspeed-toll)** | Zero-hardware, fully simulated highway toll digital twin | React · MongoDB · RabbitMQ · ROS 2 | Public showcase · Private core |
 | 💇 **[queuepay](https://github.com/harsh-pandhe/queuepay)** | QR-scan-to-pay salon queue booking — Next.js web + Flutter Android on Supabase, RLS-first data model, labelled good-first-issue backlog, Dependabot + CI from day one; first outside contribution (architecture flow diagram) merged | TypeScript · Flutter · Supabase | Public showcase · Private core |
@@ -367,8 +373,9 @@ Coursework: Data Structures & Algorithms, Operating Systems, DBMS, Theory of Com
 
 ## ✍️ Writing & speaking
 
-- **[dev.to/harshpandhe](https://dev.to/harshpandhe)** — 18 posts on robotics, system design, GitHub workflows, and Blender for autonomous systems
-- **[LinkedIn](https://www.linkedin.com/in/harshpandhe/)** — engineering write-ups: [drone-swarm safety architecture](https://www.linkedin.com/in/harshpandhe/recent-activity/all/), the `float('nan')` truthiness bug that corrupted a trading NAV, learning-curve analysis before scaling a dataset, and the SSRN paper announcement
+- **[dev.to/harshpandhe](https://dev.to/harshpandhe)** — 19+ posts (`2,579` followers) on robotics, system design, GitHub workflows, Blender for autonomous systems, and [building a 100% offline Android UPI expense tracker](https://dev.to/harshpandhe/how-i-built-a-100-offline-android-upi-expense-tracker-flutter-drift-sqlite-zero-cloud-35h3)
+- **[LinkedIn](https://www.linkedin.com/in/harshpandhe/)** — **`99.8K` impressions · `1,558` new followers · `2,691` engagements in 2026** across 92 posts, including [2026 LinkedIn Wrapped](https://www.linkedin.com/feed/update/urn:li:activity:7544737096603791361/), drone-swarm safety architecture, the `float('nan')` truthiness bug, and SSRN paper write-ups
+- **[Potnis Channels](https://www.youtube.com/@Potnis_App)** — YouTube (`@Potnis_App`) & Instagram (`@potnis.app`) product demos and privacy-first finance content
 - **CODE2LAUNCH** — workshop leader, 70+ attendees (React, Node.js, JavaScript)
 - **Infotsav '25** — speaker (CityConnect)
 
@@ -392,6 +399,11 @@ Coursework: Data Structures & Algorithms, Operating Systems, DBMS, Theory of Com
 ## 🚀 What's next
 
 - [x] ✅ **IRoC-U 2026 Finals** — reached the Final Field Round (one of 20 teams)
+- [x] ✅ **Aksh website live** — [`akshlang.dev`](https://akshlang.dev) launched (`akshlang/website` public, compiler private)
+- [x] ✅ **SthiraOS live** — made-in-India OS project renamed and live at [`harsh-pandhe.github.io/sthiraos`](https://harsh-pandhe.github.io/sthiraos)
+- [x] ✅ **Potnis on AlternativeTo** — approved & live at [`alternativeto.net/software/potnis/about`](https://alternativeto.net/software/potnis/about/)
+- [x] ✅ **Taramandal GitHub org** — moved into [`taramandal-hq`](https://github.com/taramandal-hq)
+- [x] ✅ **2026 Year in Review** — `2,886` git commits across `58` active repos · `99.8K` LinkedIn impressions
 - [ ] Get the negative-result paper onto **arXiv q-fin.PM** (seeking endorsement)
 - [ ] **RopeIQ** — industry outreach and enterprise validation on the deployed service
 - [ ] **ChronoTrack** — enterprise pilot deployment
